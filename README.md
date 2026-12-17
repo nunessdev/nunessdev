@@ -1,4 +1,6 @@
-## Hi there 👋
+### Hey there, I'm Diogo, welcome in!
+
+I'm a Computer Science graduate from the University of Coimbra, comfortable with Python and C, and currently learning Go. I like to build projects that I find interesting, but above all, I'm a Linux and gaming nerd! 🤓
 
 <!--
 **nunessdev/nunessdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
